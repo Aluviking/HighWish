@@ -134,6 +134,7 @@ const WATCHES = [
     badge: null,
     badgeStyle: '',
     inStock: true,
+    hidden: true,
     img: null, // → 'assets/images/casio-w218hm-5b.jpg'
     description: 'El Casio W-218HM-5B es el reloj deportivo que lo tiene todo sin costar una fortuna. Con su resistente caja de resina azul, este reloj digital Casio ofrece dual time para quien viaja o tiene contactos en otras zonas horarias, junto con cronómetro de precisión, alarma programable y una batería de 5 años que lo convierte en un compañero sin preocupaciones. Ideal para deporte, aventura o uso diario intenso.',
     features: [
@@ -433,7 +434,7 @@ function getWatchBySlug(slug) {
 
 // Helper: get watches by brand
 function getWatchesByBrand(brand) {
-  return WATCHES.filter(w => w.brand === brand);
+  return WATCHES.filter(w => w.brand === brand && !w.hidden);
 }
 
 // Helper: render stars HTML
@@ -449,5 +450,5 @@ function renderStars(rating) {
 
 // Helper: get related watches
 function getRelated(watch) {
-  return watch.related.map(id => getWatchById(id)).filter(Boolean);
+  return watch.related.map(id => getWatchById(id)).filter(w => w && !w.hidden);
 }

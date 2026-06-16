@@ -502,8 +502,8 @@ function renderWatchCard(watch, opts = {}) {
 function renderFeaturedWatches() {
   const container = document.getElementById('featured-watches');
   if (!container) return;
-  // Featured: best rated watches
-  const featured = [...WATCHES].sort((a, b) => b.rating - a.rating).slice(0, 3);
+  // Featured: best rated watches (exclude hidden)
+  const featured = [...WATCHES].filter(w => !w.hidden).sort((a, b) => b.rating - a.rating).slice(0, 3);
   container.innerHTML = featured.map(w => renderWatchCard(w)).join('');
   initWishlist();
   initCardLinks();
@@ -514,7 +514,7 @@ function renderFeaturedWatches() {
 function renderAllProducts() {
   const container = document.getElementById('all-watches');
   if (!container) return;
-  container.innerHTML = WATCHES.map(w => renderWatchCard(w)).join('');
+  container.innerHTML = WATCHES.filter(w => !w.hidden).map(w => renderWatchCard(w)).join('');
   initFilters();
   initWishlist();
   initCardLinks();
