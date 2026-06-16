@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#c9a96e">
+  <title>Sin conexión — HighWish</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600&family=Raleway:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #c9a96e;
+      --bg: #080808;
+      --text: rgba(255,255,255,0.9);
+      --muted: rgba(255,255,255,0.35);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Raleway', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    .content { max-width: 480px; }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: white;
+      margin-bottom: 3rem;
+      letter-spacing: 0.04em;
+    }
+    .logo span { color: var(--gold); }
+    .icon {
+      font-size: 4rem;
+      margin-bottom: 1.5rem;
+      display: block;
+      opacity: 0.5;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 400;
+      font-style: italic;
+      margin-bottom: 1rem;
+      color: white;
+    }
+    p {
+      font-size: 1rem;
+      color: var(--muted);
+      line-height: 1.7;
+      margin-bottom: 2.5rem;
+    }
+    .divider {
+      width: 50px; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 1.5rem auto 2rem;
+    }
+    a {
+      display: inline-block;
+      padding: 12px 28px;
+      background: linear-gradient(135deg, #8b7350, var(--gold));
+      color: #080808;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 4px;
+      transition: all 0.3s ease;
+    }
+    a:hover { transform: translateY(-2px); box-shadow: 0 0 40px rgba(201,169,110,0.3); }
+  </style>
+</head>
+<body>
+  <div class="content">
+    <div class="logo">High<span>Wish</span></div>
+    <span class="icon">📡</span>
+    <h1>Sin conexión a internet</h1>
+    <div class="divider"></div>
+    <p>Parece que no tienes conexión en este momento. Nuestros relojes te esperan cuando vuelvas online.</p>
+    <a href="/" onclick="location.reload()">Intentar de nuevo</a>
+  </div>
+</body>
+</html>

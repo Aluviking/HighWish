@@ -1,0 +1,9 @@
+{
+  "name": "highwish",
+  "version": "1.0.0",
+  "description": "HighWish — Luxury Timepieces",
+  "scripts": {
+    "dev": "npx live-server --port=3000",
+    "start": "npx serve ."
+  }
+}

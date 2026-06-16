@@ -1,0 +1,45 @@
+{
+  "name": "HighWish — Relojes de Lujo",
+  "short_name": "HighWish",
+  "description": "Tu destino premium de relojes de lujo. Casio, Curren y G-Force.",
+  "start_url": "/index.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#c9a96e",
+  "orientation": "portrait-primary",
+  "lang": "es",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Ver Relojes",
+      "url": "/products.html",
+      "description": "Explorar todos los relojes"
+    },
+    {
+      "name": "Casio",
+      "url": "/brand-casio.html",
+      "description": "Colección Casio"
+    }
+  ]
+}

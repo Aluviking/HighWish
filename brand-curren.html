@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Curren en HighWish — Elegancia redefinida. Relojes de lujo accesible con diseños que rivalizan con las grandes casas relojeras.">
+  <meta name="theme-color" content="#c9a96e">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+  <title>Curren — HighWish Luxury Timepieces</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Raleway:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="page-loader" id="loader">
+  <div class="loader-logo">High<span>Wish</span></div>
+  <div class="loader-track"><div class="loader-bar"></div></div>
+</div>
+
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-logo">
+        <span class="logo-name">High<span>Wish</span></span>
+      </a>
+      <ul class="navbar-links">
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li><a href="products.html" class="nav-link">Relojes</a></li>
+        <li><a href="brand-casio.html" class="nav-link">Casio</a></li>
+        <li><a href="brand-curren.html" class="nav-link active">Curren</a></li>
+        <li><a href="brand-gforce.html" class="nav-link">G-Force</a></li>
+      </ul>
+      <div class="navbar-actions">
+        <button class="nav-icon-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button class="nav-icon-btn"><i class="fa-regular fa-heart"></i></button>
+      </div>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu-overlay" id="menu-overlay"></div>
+<div class="mobile-menu" id="mobile-menu">
+  <ul class="mobile-nav-links">
+    <li><a href="index.html" class="mobile-nav-link">Inicio</a></li>
+    <li><a href="products.html" class="mobile-nav-link">Relojes</a></li>
+    <li><a href="brand-casio.html" class="mobile-nav-link">Casio</a></li>
+    <li><a href="brand-curren.html" class="mobile-nav-link active">Curren</a></li>
+    <li><a href="brand-gforce.html" class="mobile-nav-link">G-Force</a></li>
+  </ul>
+</div>
+
+<div class="brand-page">
+  <!-- Brand Hero -->
+  <div class="brand-hero bh-curren">
+    <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,8,0,0.78) 0%,rgba(12,8,0,0.3) 60%,transparent 100%)"></div>
+    <div style="position:absolute;right:8%;top:50%;transform:translateY(-50%);width:45vw;max-width:600px;aspect-ratio:1;border:1px solid rgba(201,169,110,0.18);pointer-events:none"></div>
+    <div style="position:absolute;right:10%;top:50%;transform:translateY(-50%);width:35vw;max-width:460px;aspect-ratio:1;border:1px solid rgba(201,169,110,0.1);pointer-events:none"></div>
+
+    <div class="container" style="position:relative;z-index:1;padding-top:120px">
+      <div class="brand-hero-content">
+        <div class="page-breadcrumb" style="margin-bottom:2rem">
+          <a href="index.html">Inicio</a>
+          <i class="fa-solid fa-chevron-right" style="font-size:0.6rem"></i>
+          <span style="color:var(--gold)">Curren</span>
+        </div>
+        <p class="bh-eyebrow">Colección Curren — HighWish</p>
+        <div class="bh-bg-text">CURREN</div>
+        <h1 class="bh-title">El lujo no debería<br>ser un privilegio</h1>
+        <p class="bh-desc">Curren nació con una misión revolucionaria: demostrar que la elegancia y el buen gusto no tienen precio prohibitivo. Desde 2006, ha conquistado corazones en más de 80 países con relojes que se ven de mil dólares y se sienten como tales.</p>
+        <div style="display:flex;gap:1rem;margin-top:2rem;flex-wrap:wrap">
+          <a href="products.html?brand=curren" class="btn btn-primary btn-lg">Ver Relojes Curren</a>
+          <a href="#curren-historia" class="btn btn-ghost btn-lg">Conocer la Historia</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stats -->
+  <div class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item reveal"><div class="stat-num">2006</div><div class="stat-label">Año de Fundación</div></div>
+        <div class="stat-item reveal reveal-d2"><div class="stat-num">80<span style="font-size:1.5rem">+</span></div><div class="stat-label">Países Alcanzados</div></div>
+        <div class="stat-item reveal reveal-d3"><div class="stat-num">500<span style="font-size:1.5rem">+</span></div><div class="stat-label">Modelos Creados</div></div>
+        <div class="stat-item reveal reveal-d4"><div class="stat-num">4.6<span style="font-size:1.5rem">★</span></div><div class="stat-label">Calificación Global</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Story -->
+  <section class="section" id="curren-historia">
+    <div class="container-sm">
+      <div class="section-header">
+        <span class="eyebrow">La Historia</span>
+        <h2 class="section-title reveal">Del taller al<br><em>fenómeno global</em></h2>
+        <div class="divider"></div>
+        <p class="section-sub reveal reveal-d1">La filosofía de Curren es simple pero poderosa: ¿Por qué debería el lujo ser exclusivo de los que pueden gastar miles? Con materiales premium y diseño de clase mundial, Curren lleva lo mejor al alcance de todos.</p>
+      </div>
+    </div>
+    <div class="container">
+      <div class="timeline-section">
+        <div class="timeline" id="brand-timeline"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Curren -->
+  <section class="section-sm" style="background:var(--bg-secondary)">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">El Diferencial</span>
+        <h2 class="section-title reveal">Lo que hace especial<br>a <em>Curren</em></h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem" class="values-grid">
+        <div class="reveal" style="padding:2rem;background:var(--bg-card);border:1px solid var(--border-dark);border-radius:var(--r-lg)">
+          <i class="fa-solid fa-palette" style="color:var(--gold);font-size:1.5rem;margin-bottom:1rem"></i>
+          <h4 style="font-family:var(--font-sans);font-size:1rem;font-weight:600;margin-bottom:0.5rem">Diseño de Alta Joyería</h4>
+          <p style="font-size:0.85rem;max-width:none">Cada curva, cada índice, cada terminado es estudiado por diseñadores especializados en alta relojería.</p>
+        </div>
+        <div class="reveal reveal-d2" style="padding:2rem;background:var(--bg-card);border:1px solid var(--border-dark);border-radius:var(--r-lg)">
+          <i class="fa-solid fa-layer-group" style="color:var(--gold);font-size:1.5rem;margin-bottom:1rem"></i>
+          <h4 style="font-family:var(--font-sans);font-size:1rem;font-weight:600;margin-bottom:0.5rem">Materiales Premium</h4>
+          <p style="font-size:0.85rem;max-width:none">Acero inoxidable 316L quirúrgico, cuero genuino, cristal mineral endurecido y chapados IP de alta durabilidad.</p>
+        </div>
+        <div class="reveal reveal-d4" style="padding:2rem;background:var(--bg-card);border:1px solid var(--border-dark);border-radius:var(--r-lg)">
+          <i class="fa-solid fa-equals" style="color:var(--gold);font-size:1.5rem;margin-bottom:1rem"></i>
+          <h4 style="font-family:var(--font-sans);font-size:1rem;font-weight:600;margin-bottom:0.5rem">Precio Justo</h4>
+          <p style="font-size:0.85rem;max-width:none">Sin intermediarios ni márgenes inflados por el nombre. Pagas por el reloj, no por el marketing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Curren Watches -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Colección en HighWish</span>
+        <h2 class="section-title reveal">Relojes <em>Curren</em> disponibles</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="products-grid products-grid-3" id="brand-watches"></div>
+    </div>
+  </section>
+
+  <!-- Other brands -->
+  <section class="section-sm" style="background:var(--bg-secondary)">
+    <div class="container-sm" style="text-align:center">
+      <span class="eyebrow">Explorar Más</span>
+      <h2 class="section-title reveal">Descubre más marcas</h2>
+      <div class="divider"></div>
+      <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-top:2rem">
+        <a href="brand-casio.html" class="btn btn-outline">Casio <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="brand-gforce.html" class="btn btn-ghost">G-Force <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="products.html" class="btn btn-ghost">Ver Todo <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="navbar-logo" style="display:inline-flex;margin-bottom:0.5rem"><span class="logo-name">High<span>Wish</span></span></a>
+        <p class="footer-desc">Tu destino premium de relojes de lujo.</p>
+        <div class="footer-social">
+          <a href="#" class="soc-link"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="soc-link"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="soc-link"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="#" class="soc-link"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <p class="foot-col-title">Marcas</p>
+        <ul class="foot-links">
+          <li><a href="brand-casio.html" class="foot-link">Casio</a></li>
+          <li><a href="brand-curren.html" class="foot-link">Curren</a></li>
+          <li><a href="brand-gforce.html" class="foot-link">G-Force</a></li>
+        </ul>
+      </div>
+      <div><p class="foot-col-title">Tienda</p><ul class="foot-links"><li><a href="products.html" class="foot-link">Todos los relojes</a></li><li><a href="#" class="foot-link">Contacto</a></li></ul></div>
+      <div><p class="foot-col-title">Soporte</p><ul class="foot-links"><li><a href="#" class="foot-link">FAQ</a></li><li><a href="https://wa.me/573025958035" class="foot-link" target="_blank">WhatsApp</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p class="foot-copy">© 2025 HighWish. Todos los derechos reservados.</p></div>
+  </div>
+</footer>
+
+<button class="back-to-top" style="position:fixed;bottom:2rem;right:1.5rem;z-index:900;width:42px;height:42px;background:var(--gold);color:var(--bg-primary);border:none;font-size:1rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity 0.3s ease;display:flex;align-items:center;justify-content:center">
+  <i class="fa-solid fa-chevron-up"></i>
+</button>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<style>@media(max-width:767px){.values-grid{grid-template-columns:1fr!important}}</style>
+</body>
+</html>

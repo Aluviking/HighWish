@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<!--
+  INSTRUCCIONES PARA GENERAR LOS ÍCONOS PWA:
+  1. Abre este archivo en Chrome
+  2. Los íconos se descargarán automáticamente
+  3. Copia icon-192.png e icon-512.png a esta misma carpeta (assets/icons/)
+-->
+<html>
+<head><title>Generar íconos PWA - HighWish</title>
+<style>
+  body{font-family:sans-serif;background:#111;color:#fff;padding:2rem;text-align:center}
+  canvas{border:1px solid #c9a96e;margin:1rem;border-radius:8px}
+  .btn{background:#c9a96e;color:#000;border:none;padding:10px 20px;border-radius:4px;cursor:pointer;font-weight:700;margin:0.5rem}
+</style>
+</head>
+<body>
+<h2 style="color:#c9a96e">Generador de Íconos PWA — HighWish</h2>
+<p style="color:#888">Haz clic en los botones para descargar los íconos PNG</p>
+<br>
+<canvas id="c192" width="192" height="192"></canvas>
+<canvas id="c512" width="512" height="512"></canvas>
+<br>
+<button class="btn" onclick="download(192)">Descargar icon-192.png</button>
+<button class="btn" onclick="download(512)">Descargar icon-512.png</button>
+
+<script>
+function drawIcon(canvas, size) {
+  const ctx = canvas.getContext('2d');
+  const s = size;
+  const cx = s / 2, cy = s / 2;
+
+  // Background
+  ctx.fillStyle = '#0d0d0d';
+  roundRect(ctx, 0, 0, s, s, s * 0.156);
+  ctx.fill();
+
+  // Watch face
+  ctx.beginPath();
+  ctx.arc(cx, cy, s * 0.27, 0, Math.PI * 2);
+  ctx.fillStyle = '#1a1a1a';
+  ctx.fill();
+  ctx.strokeStyle = '#c9a96e';
+  ctx.lineWidth = s * 0.006;
+  ctx.stroke();
+
+  // Straps
+  ctx.fillStyle = '#222';
+  roundRect(ctx, cx - s*0.05, cy - s*0.42, s*0.1, s*0.15, s*0.02);
+  ctx.fill();
+  roundRect(ctx, cx - s*0.05, cy + s*0.27, s*0.1, s*0.15, s*0.02);
+  ctx.fill();
+
+  // Hour hand (gold)
+  ctx.save();
+  ctx.translate(cx, cy);
+  ctx.rotate(-Math.PI / 4);
+  ctx.fillStyle = '#c9a96e';
+  ctx.fillRect(-s*0.008, -s*0.18, s*0.016, s*0.18);
+  ctx.restore();
+
+  // Minute hand (white)
+  ctx.save();
+  ctx.translate(cx, cy);
+  ctx.rotate(Math.PI * 2 / 3);
+  ctx.fillStyle = 'rgba(255,255,255,0.85)';
+  ctx.fillRect(-s*0.006, -s*0.23, s*0.012, s*0.23);
+  ctx.restore();
+
+  // Center dot
+  ctx.beginPath();
+  ctx.arc(cx, cy, s * 0.02, 0, Math.PI * 2);
+  ctx.fillStyle = '#c9a96e';
+  ctx.fill();
+
+  // Text
+  ctx.fillStyle = '#c9a96e';
+  ctx.font = `bold ${s*0.07}px Georgia, serif`;
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText('HW', cx, cy + s*0.08);
+}
+
+function roundRect(ctx, x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.lineTo(x + w - r, y);
+  ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+  ctx.lineTo(x + w, y + h - r);
+  ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  ctx.lineTo(x + r, y + h);
+  ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+  ctx.lineTo(x, y + r);
+  ctx.quadraticCurveTo(x, y, x + r, y);
+  ctx.closePath();
+}
+
+function download(size) {
+  const canvas = document.getElementById('c' + size);
+  const a = document.createElement('a');
+  a.href = canvas.toDataURL('image/png');
+  a.download = 'icon-' + size + '.png';
+  a.click();
+}
+
+drawIcon(document.getElementById('c192'), 192);
+drawIcon(document.getElementById('c512'), 512);
+</script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Todos los relojes HighWish — Casio, Curren y G-Force. Colección completa con precios y garantía oficial.">
+  <meta name="theme-color" content="#c9a96e">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+  <title>Relojes — HighWish Luxury Timepieces</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Raleway:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Page Loader -->
+<div class="page-loader" id="loader">
+  <div class="loader-logo">High<span>Wish</span></div>
+  <div class="loader-track"><div class="loader-bar"></div></div>
+</div>
+
+<!-- Navigation -->
+<nav class="navbar scrolled" id="navbar">
+  <div class="container">
+    <div class="navbar-inner">
+      <a href="index.html" class="navbar-logo">
+        <span class="logo-name">High<span>Wish</span></span>
+      </a>
+      <ul class="navbar-links">
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li><a href="products.html" class="nav-link active">Relojes</a></li>
+      </ul>
+      <div class="navbar-actions">
+        <button class="nav-icon-btn" aria-label="Buscar"><i class="fa-solid fa-magnifying-glass"></i></button>
+        <button class="nav-icon-btn" aria-label="Favoritos"><i class="fa-regular fa-heart"></i></button>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu-overlay" id="menu-overlay"></div>
+<div class="mobile-menu" id="mobile-menu">
+  <ul class="mobile-nav-links">
+    <li><a href="index.html" class="mobile-nav-link">Inicio</a></li>
+    <li><a href="products.html" class="mobile-nav-link active">Relojes</a></li>
+  </ul>
+</div>
+
+<!-- Page Header -->
+<div class="page-top">
+  <div class="page-title-section">
+    <div class="container">
+      <div class="page-breadcrumb">
+        <a href="index.html">Inicio</a>
+        <i class="fa-solid fa-chevron-right" style="font-size:0.6rem"></i>
+        <span>Relojes</span>
+      </div>
+      <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:1rem">
+        <div>
+          <span class="eyebrow" style="justify-content:flex-start;margin-bottom:0.5rem">Colección Completa</span>
+          <h1 style="font-size:clamp(2rem,5vw,3.5rem)">Todos los <em style="color:var(--gold)">relojes</em></h1>
+        </div>
+        <p style="max-width:45ch;font-size:0.95rem;color:var(--text-2)">
+          Nueve relojes seleccionados de las mejores marcas. Cada uno con historia, precisión y carácter propio.
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Filters -->
+<div class="container">
+  <div class="filters-row">
+    <span class="filter-label">Marca:</span>
+    <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+      <button class="filter-btn active" data-group="brand" data-filter="all">Todas</button>
+      <button class="filter-btn" data-group="brand" data-filter="casio">Casio</button>
+      <button class="filter-btn" data-group="brand" data-filter="curren">Curren</button>
+      <button class="filter-btn" data-group="brand" data-filter="gforce">G-Force</button>
+    </div>
+    <span class="filter-label" style="margin-left:1rem">Tipo:</span>
+    <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+      <button class="filter-btn active" data-group="category" data-filter="all">Todos</button>
+      <button class="filter-btn" data-group="category" data-filter="sport">Sport</button>
+      <button class="filter-btn" data-group="category" data-filter="dress">Elegante</button>
+      <button class="filter-btn" data-group="category" data-filter="tactical">Táctico</button>
+      <button class="filter-btn" data-group="category" data-filter="outdoor">Outdoor</button>
+    </div>
+    <div class="filters-spacer"></div>
+    <span class="filters-count">9 relojes</span>
+  </div>
+</div>
+
+<!-- Products Grid -->
+<section class="section-sm">
+  <div class="container">
+    <div class="products-grid" id="all-watches">
+      <!-- Rendered by JS -->
+      <div style="grid-column:1/-1;text-align:center;padding:4rem;color:var(--text-3)">
+        <i class="fa-solid fa-spinner fa-spin" style="font-size:2rem"></i>
+        <p style="margin-top:1rem">Cargando relojes...</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="navbar-logo" style="display:inline-flex;margin-bottom:0.5rem">
+          <span class="logo-name">High<span>Wish</span></span>
+        </a>
+        <p class="footer-desc">Tu destino premium de relojes de lujo. Calidad, elegancia y precisión.</p>
+        <div class="footer-social">
+          <a href="#" class="soc-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="soc-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="soc-link" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://wa.me/573025958035" class="soc-link" aria-label="WhatsApp" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div>
+        <p class="foot-col-title">Relojes</p>
+        <ul class="foot-links">
+          <li><a href="products.html" class="foot-link">Todos los relojes</a></li>
+          <li><a href="products.html?brand=casio" class="foot-link">Casio</a></li>
+          <li><a href="products.html?brand=curren" class="foot-link">Curren</a></li>
+          <li><a href="products.html?brand=gforce" class="foot-link">G-Force</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-col-title">Información</p>
+        <ul class="foot-links">
+          <li><a href="#" class="foot-link">Sobre HighWish</a></li>
+          <li><a href="#" class="foot-link">Garantía oficial</a></li>
+          <li><a href="#" class="foot-link">Cómo comprar</a></li>
+          <li><a href="#" class="foot-link">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-col-title">Soporte</p>
+        <ul class="foot-links">
+          <li><a href="#" class="foot-link">FAQ</a></li>
+          <li><a href="#" class="foot-link">Devoluciones</a></li>
+          <li><a href="#" class="foot-link">Rastrear pedido</a></li>
+          <li><a href="https://wa.me/573025958035" class="foot-link" target="_blank">WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="foot-copy">© 2025 HighWish. Todos los derechos reservados.</p>
+      <div class="foot-legal">
+        <a href="#">Privacidad</a>
+        <a href="#">Términos</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" style="position:fixed;bottom:2rem;right:1.5rem;z-index:900;width:42px;height:42px;background:var(--gold);color:var(--bg-primary);border:none;font-size:1rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity 0.3s ease;display:flex;align-items:center;justify-content:center" aria-label="Ir arriba">
+  <i class="fa-solid fa-chevron-up"></i>
+</button>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+
+<style>
+  @media(max-width:767px){.brand-links-grid{grid-template-columns:1fr!important}}
+</style>
+</body>
+</html>
